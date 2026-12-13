@@ -1,0 +1,6 @@
+{
+  "name": "Urinoir 3D Studio",
+  "description": "Studio visualisasi 3D urinoir keramik detail tinggi dengan animasi bilas air otomatis pasca-penggunaan, pengaturan durasi dan kecepatan aliran, serta ekspor langsung ke format .GLB.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
